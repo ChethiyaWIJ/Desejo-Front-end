@@ -1,0 +1,53 @@
+@use '../../scss/typography.scss';
+
+
+.wrapper{
+    background: #000;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.mainContainer{
+    display: flex;
+    width: 85%;
+    justify-content: space-between;
+    padding: 5rem 0rem;
+
+    .leftContainer{
+        display: flex;
+        flex-direction: column;
+        gap: 2.5rem;
+        width: 45%;
+        justify-content: center;
+
+    }
+
+    .videoContainer{
+        display: flex;
+        width: 50%;
+        height: auto;
+    }
+}
+
+.textConatiner{
+    display: flex;
+    flex-direction: column;
+
+    .textTitle{
+        color: #BA9739;
+        @include typography.body-description-3 ;
+    }
+
+    hr{
+        border: 1px solid rgba(192, 191, 191, 0.87);
+        margin-bottom: 1rem;
+        margin-top: 0.2rem;
+    }
+
+    .description{
+        color: #fff;
+        @include typography.body-subtitle-3;
+        line-height: 1.25rem;
+    }
+}

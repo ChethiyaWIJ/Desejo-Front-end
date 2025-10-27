@@ -1,0 +1,39 @@
+@use "../../scss/typography.scss";
+
+
+.wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.mainContianer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    width: 70%;
+
+
+    .title {
+        @include typography.body-title-6;
+        color: #000000;
+    }
+
+    .description {
+        @include typography.body-subtitle-2;
+        color: #000000;
+    }
+}
+
+.iconContainer {
+    display: flex;
+    gap: 1.88rem;
+
+    img {
+        width: 1.875rem;
+        height: 1.875rem;
+    }
+}

@@ -1,0 +1,21 @@
+
+
+.categoriesContainer {
+    width: 100%;
+    position: absolute;
+    top: 5rem;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+}
+
+
+.exploreContainer{
+    width: 80%;
+    position: absolute;
+    top: 5rem;
+    z-index: 5;
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 1.5rem;
+}

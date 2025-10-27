@@ -1,0 +1,63 @@
+@use "../../scss/typography.scss";
+
+.wrapper {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    background: url("/src/assets/Images/beinspired-bgimg.jpeg") no-repeat;
+    background-size: cover;
+    z-index: 1;
+    
+
+    // background-position: center;
+}
+
+.mainContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.40) 0%, rgba(0, 0, 0, 0.00) 24.27%);
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+
+
+}
+
+.topConatiner {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+
+    .title {
+        @include typography.body-title-1;
+        color: #fff;
+        text-align: center;
+    }
+
+    hr {
+        width: 9.59375rem;
+        border: 2px solid #ba9739;
+        margin-bottom: 1rem;
+    }
+
+    .description {
+        @include typography.body-description-5;
+        color: #fff;
+        text-align: center;
+        text-transform: uppercase;
+        width: 60%;
+    }
+}
+
+.cardContainer{
+    display: grid;
+    width: 80%;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 2.81rem;
+}

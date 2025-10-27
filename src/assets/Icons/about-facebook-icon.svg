@@ -1,0 +1,14 @@
+<svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="logos/facebook">
+<g clip-path="url(#clip0_1_1274)">
+<rect x="7" y="7" width="30" height="30" rx="15" fill="#BA9739"/>
+<path id="Vector" d="M24.5 23.875H27.625L28.875 18.875H24.5V16.375C24.5 15.0875 24.5 13.875 27 13.875H28.875V9.675C28.4675 9.62125 26.9287 9.5 25.3037 9.5C21.91 9.5 19.5 11.5712 19.5 15.375V18.875H15.75V23.875H19.5V34.5H24.5V23.875Z" fill="white"/>
+</g>
+<rect x="3.5" y="3.5" width="37" height="37" rx="18.5" stroke="#BA9739" stroke-width="7"/>
+</g>
+<defs>
+<clipPath id="clip0_1_1274">
+<rect x="7" y="7" width="30" height="30" rx="15" fill="white"/>
+</clipPath>
+</defs>
+</svg>

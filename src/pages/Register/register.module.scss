@@ -1,0 +1,29 @@
+
+
+.registerConatiner{
+    display: flex;
+    width: 100%;   
+}
+
+.imgContainer{
+    display: flex;
+    width: 50%;
+    height: 59.8125rem;
+    flex-shrink: 0;
+    border: none;
+
+    img{
+        object-fit: cover;
+        height: 100%;
+        width: 100%;
+        border: none;
+    }
+}
+
+.formContainer{
+    display: flex;
+    width: 50%;
+    height: 59.8125rem;
+    align-items: center;
+    justify-content: center;
+}

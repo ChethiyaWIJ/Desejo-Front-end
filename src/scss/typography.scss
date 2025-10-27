@@ -1,0 +1,199 @@
+$font-main: "Cormorant Unicase", serif;
+$font-secondary: "Montserrat", sans-serif;
+$font-admin: "Poppins", sans-serif;
+
+/*------Description: This mixin is used to style the text in the navbar------*/
+@mixin navbar-text {
+    font-family: $font-main;
+    font-size: 1.1875rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+/*------Description: This mixin is used to style the text in the footer------*/
+@mixin footer-description-1 {
+    font-family: $font-secondary;
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5rem;
+}
+
+@mixin footer-description-2 {
+    font-family: $font-secondary;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+@mixin footer-title-1 {
+    font-family: $font-main;
+    font-size: 1.0625rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+@mixin footer-title-2 {
+    font-family: $font-main;
+    font-size: 1.125rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+@mixin footer-title-3 {
+    font-family: $font-main;
+    font-size: 1.3125rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+/*------Body Text - Title------*/
+@mixin body-title-1 {
+    font-family: $font-main;
+    font-size: 2.25rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+@mixin body-title-2 {
+    font-family: $font-main;
+    font-size: 4.6875rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 93.1%;
+}
+
+@mixin body-title-3 {
+    font-family: $font-main;
+    font-size: 2rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+@mixin body-title-4 {
+    font-family: $font-main;
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+@mixin body-title-5 {
+    font-family: $font-main;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 136.6%;
+}
+
+@mixin body-title-6 {
+    font-family: $font-main;
+    font-size: 2.25rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 104.9%;
+}
+
+@mixin body-title-7 {
+    font-family: $font-main;
+    font-size: 1.625rem;
+    font-style: normal;
+    font-weight: 600;
+}
+
+/*------Body Text - Subtitle------*/
+@mixin body-subtitle-1 {
+    font-family: $font-secondary;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 104.9%;
+}
+
+@mixin body-subtitle-2 {
+    font-family: $font-secondary;
+    font-size: 1.125rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 104.9%;
+}
+
+@mixin body-subtitle-3 {
+    font-family: $font-secondary;
+    font-size: 1.0625rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 104.9%;
+}
+
+/*------Body Text - Descriptions------*/
+@mixin body-description-1 {
+    font-family: $font-secondary;
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 104.9%;
+}
+
+@mixin body-description-2 {
+    font-family: $font-secondary;
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 104.9%;
+}
+
+@mixin body-description-3 {
+    font-family: $font-secondary;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+@mixin body-description-4 {
+    font-family: $font-secondary;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+@mixin body-description-5 {
+    font-family: $font-secondary;
+    font-size: 1.0625rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+@mixin body-description-6 {
+    font-family: $font-secondary;
+    font-size: 0.75rem;
+    font-style: normal;
+    font-weight: 600;
+}
+
+@mixin body-description-7 {
+    font-family: $font-secondary;
+    font-size: 0.8125rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+@mixin body-description-8 {
+    font-family: $font-secondary;
+    font-size: 1.125rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+

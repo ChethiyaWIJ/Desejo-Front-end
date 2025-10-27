@@ -1,0 +1,181 @@
+@use '../../scss/typography.scss';
+
+.wrapper{
+    display: flex;
+    width: 100%;
+    padding-top:6rem;
+    padding-bottom:8rem;
+    justify-content: center;
+}
+
+.formContainer{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.topConatiner {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+
+    .title {
+        @include typography.body-title-1;
+        color: #000;
+        text-align: center;
+    }
+
+    hr {
+        width: 9.59375rem;
+        border: 2px solid #ba9739;
+        margin-bottom: 1rem;
+    }
+
+    .description {
+        @include typography.body-description-5;
+        color: #000;
+        text-align: center;
+        text-transform: uppercase;
+    }
+}
+
+
+.form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 3rem;
+    align-items: center;
+
+}
+
+.nameContainer{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+
+    input{
+        width: 45%;
+        border: none;
+        border-bottom: 1px solid #000;
+
+        &::placeholder{
+            @include typography.body-description-1;
+        }
+
+        &:focus{
+            outline: none;
+            @include typography.body-description-1;
+        }
+
+    }
+
+}
+
+.emailContainer{
+    width: 100%;
+
+    input{
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #000;
+
+        &::placeholder{
+            @include typography.body-description-1;
+        }
+
+        &:focus{
+            outline: none;
+            @include typography.body-description-1;
+        }
+
+    }
+}
+
+.contactNuContainer{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+
+    input{
+        width: 45%;
+        border: none;
+        border-bottom: 1px solid #000;
+
+        &::placeholder{
+            @include typography.body-description-1;
+        }
+
+        &:focus{
+            outline: none;
+            @include typography.body-description-1;
+        }
+
+    }
+}
+
+.messageContainer{
+    width: 100%;
+    margin-top: 3rem;
+
+    input{
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #000;
+
+        &::placeholder{
+            @include typography.body-description-1;
+        }
+
+        &:focus{
+            outline: none;
+            @include typography.body-description-1;
+        }
+
+    }
+}
+
+.checkboxContainer{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    top: -1rem;
+
+    label {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        color: #000;
+        @include typography.body-description-1;
+
+        span{
+            @include typography.body-description-4;
+            font-size: 0.875rem;
+            position: relative;
+            left: -0.2rem;
+        }
+
+    }
+}
+
+.buttonContainer{
+    width: 40%;
+
+    .button{
+        width: 100%;
+        height: 2.1875rem;
+        border-radius: 0.4375rem;
+        background: #004C45;
+        color: #FFF;
+        border: none;
+        cursor: pointer;
+        @include typography.body-description-3;
+    }
+}

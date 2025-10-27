@@ -1,0 +1,35 @@
+@use "../../scss/typography.scss";
+
+.cardContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    .textConatainer {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        .title {
+            @include typography.body-title-7;
+            color: #FFF;
+            text-align: center;
+            line-height: 85.6%; /* 1.391rem */
+            letter-spacing: 0.04875rem;
+        }
+
+        .description {
+            @include typography.body-description-7;
+            text-decoration-line: underline;
+            text-transform: uppercase;
+            color: #FFF;
+            text-align: center;
+            cursor: pointer;
+        }
+    }
+}

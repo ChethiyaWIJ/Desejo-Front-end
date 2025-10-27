@@ -1,0 +1,52 @@
+@use '../../scss//typography.scss';
+
+.cardContainer {
+    display: flex;
+    width: 100%;
+    height: auto;
+    max-height: 35.3125rem;
+    border-radius: 0.9375rem;
+    flex-direction: column;
+    position: relative;
+    pointer-events: auto; 
+    background-color: transparent;
+}
+
+.cardContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0.9375rem;
+}
+
+.cardBottomContainer {
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - 2rem);
+    height: 7.24225rem;
+    padding: 0rem 0 1rem 2rem;
+    background: rgba(0, 76, 69, 0.7);
+    border-radius: 0.9375rem;
+    position: absolute;
+    bottom: 0;
+    mix-blend-mode: hard-light;
+    gap: 0.5rem;
+    justify-content: center;
+
+    .cardTitle {
+        @include typography.body-title-3;
+        color: #fff;
+        text-transform: uppercase;
+        mix-blend-mode: hard-light;
+    }
+
+    .moreLinkText{
+        @include typography.body-subtitle-3;
+        color: #fff;
+        text-transform: uppercase;
+        mix-blend-mode: hard-light;
+        text-decoration-line: underline;
+        cursor: pointer;
+    }
+}
+

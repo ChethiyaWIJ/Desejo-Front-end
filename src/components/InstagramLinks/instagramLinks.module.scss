@@ -1,0 +1,72 @@
+@use "../../scss/typography.scss";
+
+.mainContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5rem 0 5rem 0;
+    gap: 4rem;
+}
+
+.topConatiner {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+
+    .title {
+        @include typography.body-title-1;
+        color: #000;
+        text-align: center;
+    }
+
+    hr {
+        width: 9.59375rem;
+        border: 2px solid #ba9739;
+        margin-bottom: 1rem;
+    }
+
+    .description {
+        @include typography.body-description-5;
+        color: #000;
+        text-align: center;
+
+        a {
+            @include typography.body-description-5;
+            color: #000;
+            text-transform: lowercase;
+            cursor: pointer;
+            text-decoration: none;
+        }
+    }
+}
+
+.postLinkContainer {
+    display: flex;
+    gap: 2rem;
+    height: auto;
+}
+
+.viewButton {
+    width: 14.75rem;
+    height: 2.8125rem;
+    color: #fff;
+    border-radius: 0.4375rem;
+    background: #004c45;
+    border: none;
+    @include typography.body-description-6;
+    cursor: pointer;
+}
+
+.embedContainer {
+    overflow: hidden;
+    width: 328px;
+    height: 380px; 
+
+
+    .react-instagram-embed-container {
+        width: 100% !important;
+        height: 100% !important;
+    }
+}

@@ -1,0 +1,90 @@
+@use '../../scss//typography.scss';
+
+
+.mainContainer{
+    background-color: black;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 5.375rem;
+    
+    // background: #000;
+    
+}
+
+.leftContainer{
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 1.875rem;
+    margin-left: 2.5rem;
+    align-items: center;
+
+    .button{
+        display: flex;
+        background: none;
+        color: #FFF;
+        align-items: center;
+        border: none;
+        cursor: pointer;
+        @include typography.navbar-text;
+        transition: transform 0.3s ease-in-out;
+
+        &:hover{
+            transform: scale(1.1);
+        }
+    }
+
+}
+
+.logoContainer{
+    display: flex;
+    margin-right: 5rem;
+    img{
+        width: auto;
+        height: 3.55013rem;
+        flex-shrink: 0;
+    }
+}
+
+.rightContainer{
+    display: inline-flex;
+    align-items: center;
+    gap: 1.625rem;
+    margin-right: 2.5rem;
+
+    button{
+        background: none;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        transition: transform 0.3s ease-in-out;
+
+        &:hover{
+            transform: scale(1.1);
+        }
+    }
+
+    .icon{
+        width: 1.6875rem;
+        height: 1.6875rem;
+        transition: transform 0.3s ease-in-out;
+
+        &:hover{
+            transform: scale(1.1);
+        }
+    }
+
+    .iconSearch{
+        width: 1.3rem;
+        height: 1.3rem;
+        transition: transform 0.3s ease-in-out;
+
+        &:hover{
+            transform: scale(1.1);
+        }
+    }
+}

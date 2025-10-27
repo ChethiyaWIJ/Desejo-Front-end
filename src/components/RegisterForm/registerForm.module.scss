@@ -1,0 +1,187 @@
+@use "../../scss/typography.scss";
+
+.mainContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+    width: 30.875rem;
+}
+
+.titleContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+    .title {
+        color: #000;
+        @include typography.body-title-1;
+        text-transform: uppercase;
+        width: 100%;
+        text-align: center;
+    }
+
+    .subTitle {
+        color: #000;
+        @include typography.body-subtitle-1;
+        width: 90%;
+        text-align: center;
+    }
+}
+
+.formContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+
+    .nameContainer {
+        display: flex;
+        gap: 1rem;
+        width: 100%;
+
+        label {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            width: 50%;
+    
+            p {
+                color: #000;
+                @include typography.body-subtitle-2;
+            }
+    
+            p::before {
+                content: "*";
+                color: red;
+                float: left;
+            }
+    
+            input {
+                height: 2.45475rem;
+                border-radius: 0.25rem;
+                border: 1px solid #ba9739;
+                padding-left: 0.7rem;
+    
+                &::placeholder{
+                    @include typography.body-description-1;
+                    color: rgba(0, 0, 0, 0.35);
+                }
+    
+                &:active, &:focus{
+                    @include typography.body-description-1;
+                    color: rgba(0, 0, 0, 1);
+                    outline: none;
+                    border: 1px solid #ba9739;
+                }
+            }
+    
+    
+        }
+    }
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    label {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        p {
+            color: #000;
+            @include typography.body-subtitle-2;
+        }
+
+        p::before {
+            content: "*";
+            color: red;
+            float: left;
+        }
+
+        input {
+            height: 2.45475rem;
+            border-radius: 0.25rem;
+            border: 1px solid #ba9739;
+            padding-left: 0.7rem;
+
+            &::placeholder{
+                @include typography.body-description-1;
+                color: rgba(0, 0, 0, 0.35);
+            }
+
+            &:active, &:focus{
+                @include typography.body-description-1;
+                color: rgba(0, 0, 0, 1);
+                outline: none;
+                border: 1px solid #ba9739;
+            }
+        }
+
+
+    }
+}
+
+.passwordContainer {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+
+    label {
+        width: 50%;
+    }
+}
+
+
+.checkboxContainer{
+    display: flex;
+
+    label{
+        display: flex;
+        flex-direction: row;
+        gap: 0.5rem;
+        align-items: center;
+        color: #000;
+        @include typography.body-description-1;
+    }
+}
+
+
+.policyDescription {
+    color: #000;
+    @include typography.body-description-1;
+    text-align: justify;
+}
+
+.buttonContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+
+    .signInButton {
+        width: 99.5%;
+        height: 2.1875rem;
+        border-radius: 0.4375rem;
+        background: #fffbfb;
+        color: #000;
+        border: 2px solid #9d875c;
+        @include typography.body-description-3;
+        cursor: pointer;
+    }
+
+    .registerButton {
+        height: 2.1875rem;
+        border-radius: 0.4375rem;
+        background: #004c45;
+        color: #fff;
+        border: none;
+        @include typography.body-description-3;
+        cursor: pointer;
+    }
+}
